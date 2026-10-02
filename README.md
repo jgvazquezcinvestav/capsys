@@ -8,10 +8,11 @@ Herramienta de escritorio desarrollada en Python para la visualización, anális
 
 Si eres un revisor y **no deseas instalar Python ni dependencias**, puedes descargar y ejecutar la versión compilada directamente en Windows:
 
-📦 **[Descargar visualizerpro3.exe (Última versión)](https://github.com/jgvazquezitesm/capsys/releases/latest/download/visualizerpro3.exe)**
+- 📦 **[Descarga Directa: visualizerpro3.exe (v1.0.0)](https://github.com/jgvazquezitesm/capsys/releases/download/v1.0.0/visualizerpro3.exe)**
+- 🏷️ **[Página de Releases en GitHub](https://github.com/jgvazquezitesm/capsys/releases/tag/v1.0.0)**
 
 > [!NOTE]
-> Al tratarse de un repositorio privado, asegúrate de haber iniciado sesión con tu cuenta de GitHub con permisos de revisor o colaborador asignados.
+> Al tratarse de un repositorio privado, debes haber iniciado sesión en tu cuenta de GitHub con permisos de revisor/colaborador asignados.
 > Al ejecutar por primera vez en Windows, si aparece la advertencia de *SmartScreen*, selecciona **Más información** > **Ejecutar de todas formas**.
 
 ---
