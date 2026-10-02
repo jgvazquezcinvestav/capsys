@@ -8,8 +8,8 @@ Herramienta de escritorio desarrollada en Python para la visualización, anális
 
 Si eres un revisor y **no deseas instalar Python ni dependencias**, puedes descargar y ejecutar la versión compilada directamente en Windows:
 
-- 📦 **[Descarga Directa: visualizerpro3.exe (v1.0.0)](https://github.com/jgvazquezitesm/capsys/releases/download/v1.0.0/visualizerpro3.exe)**
-- 🏷️ **[Página de Releases en GitHub](https://github.com/jgvazquezitesm/capsys/releases/tag/v1.0.0)**
+- 📦 **[Descarga Directa: visualizerpro3.exe (v1.0.0)](https://github.com/jgvazquezcinvestav/capsys/releases/download/v1.0.0/visualizerpro3.exe)**
+- 🏷️ **[Página de Releases en GitHub](https://github.com/jgvazquezcinvestav/capsys/releases/tag/v1.0.0)**
 
 > [!NOTE]
 > Al tratarse de un repositorio privado, debes haber iniciado sesión en tu cuenta de GitHub con permisos de revisor/colaborador asignados.
@@ -34,7 +34,7 @@ Si eres un revisor y **no deseas instalar Python ni dependencias**, puedes desca
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com/jgvazquezitesm/capsys.git
+   git clone https://github.com/jgvazquezcinvestav/capsys.git
    cd capsys
    ```
 
