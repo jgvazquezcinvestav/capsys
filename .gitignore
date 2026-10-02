@@ -34,16 +34,18 @@ ehthumbs.db
 Desktop.ini
 .DS_Store
 
-# Legacy / Draft scripts (visualizerpro3.py is the main base file)
+# Legacy / Draft scripts (visualizerprofihr3.py [ES] and visualizer3eng.py [EN] are the base files)
 clasificador.py
 main.py
 rotapdfs.py
 visualizaconzoom*.py
 visualizar*.py
-visualizer3eng.py
 visualizerlite*.py
+visualizerpro.py
 visualizerpro2.py
+visualizerpro3.py
 visualizerpro4.py
-visualizerprof*.py
+visualizerprofhir1.py
+visualizerprofihr2.py
 visuayfix.py
 vizualizerpro.py
