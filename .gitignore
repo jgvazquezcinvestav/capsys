@@ -1,0 +1,49 @@
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE & Editor settings
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# PyInstaller build artifacts & binaries
+build/
+dist/
+*.spec
+*.exe
+
+# Credentials and sensitive files
+llave_secreta.json
+*secret*.json
+*.key
+*.pem
+*.env
+
+# Operating System files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Legacy / Draft scripts (visualizerpro3.py is the main base file)
+clasificador.py
+main.py
+rotapdfs.py
+visualizaconzoom*.py
+visualizar*.py
+visualizer3eng.py
+visualizerlite*.py
+visualizerpro2.py
+visualizerpro4.py
+visualizerprof*.py
+visuayfix.py
+vizualizerpro.py
